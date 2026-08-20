@@ -31,7 +31,7 @@ export default defineConfig({
       }
     })
   ],
-  base: process.env.CF_PAGES ? '/' : '/testing/',
+  base: process.env.CF_PAGES ? '/' : '/thirtyonelab.test/',
   root: 'src',
   envDir: '../',
   publicDir: '../public',
